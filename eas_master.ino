@@ -1842,7 +1842,7 @@ void testValve(String valve) {
         return;
     }
     
-    closeAllValvesHard();
+    closeAllValvesForced();
     delay(50);
     
     if (valve == "FL") {
@@ -2902,7 +2902,7 @@ else if (command == "STOP:ALL") {
             String valve = command.substring(5);
             
             if (currentValveCommand.active) {
-                closeAllValvesHard();
+                closeAllValvesForced();
                 currentValveCommand.active = false;
                 delay(50);
             }
