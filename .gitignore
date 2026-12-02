@@ -1,0 +1,23 @@
+# Arduino build artifacts
+*.bin
+*.elf
+*.hex
+*.map
+
+# Бэкапы
+*.bak
+*.ba
+*.orig
+
+# Кэш
+build/
+.pio/
+.vscode/
+.idea/
+
+# Секреты
+secrets.h
+
+# Системные
+.DS_Store
+Thumbs.db
